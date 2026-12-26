@@ -1,14 +1,35 @@
 {
   "shen_xingci": [
-    "shen_xingci_01.webp"
+    "shen_xingci_01.webp?v=72aff3ef"
   ],
   "gu_qingyue": [
-    "gu_qingyue_01.webp"
+    "gu_qingyue_01.webp?v=dc1c29ac"
   ],
   "sophia": [
-    "sophia_01.webp"
+    "sophia_01.webp?v=20121ab2"
   ],
   "tang_nianxia": [
-    "tang_nianxia_01.webp"
-  ]
+    "tang_nianxia_01.webp?v=b2023f9c"
+  ],
+  "deck": {
+    "buzhou": "deck/buzhou.webp?v=07d2cdad",
+    "cangjie": "deck/cangjie.webp?v=ec72ec30",
+    "fuxi": "deck/fuxi.webp?v=351fe887",
+    "guizang": "deck/guizang.webp?v=cc678123",
+    "hetu": "deck/hetu.webp?v=56a2b0cb",
+    "jingwei": "deck/jingwei.webp?v=113588d1",
+    "jumang": "deck/jumang.webp?v=9c4f968f",
+    "lingming": "deck/lingming.webp?v=ae092de3",
+    "luoshu": "deck/luoshu.webp?v=06aa3358",
+    "nuwa": "deck/nuwa.webp?v=9d288d32",
+    "suiren": "deck/suiren.webp?v=284a8b61",
+    "taicang": "deck/taicang.webp?v=d1a867fa",
+    "taotie": "deck/taotie.webp?v=e93be96c",
+    "xianweishe": "deck/xianweishe.webp?v=c2dfffc0",
+    "xihe": "deck/xihe.webp?v=3615478c",
+    "xingtian": "deck/xingtian.webp?v=fc01bce6",
+    "xirang": "deck/xirang.webp?v=b3857b98",
+    "xuanming": "deck/xuanming.webp?v=01a252db",
+    "zhurong": "deck/zhurong.webp?v=d888a15f"
+  }
 }
